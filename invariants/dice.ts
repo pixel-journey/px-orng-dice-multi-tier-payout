@@ -148,3 +148,8 @@ export function bankExtra(stake: bigint, side: Side, threshold: number): bigint 
   const payout = winPayout(stake, chance);
   return payout - stake;
 }
+
+/** How many bets are still open. */
+export function openBetCount(books: Books): number {
+  return books.bets.filter((b) => b.status === "open").length;
+}

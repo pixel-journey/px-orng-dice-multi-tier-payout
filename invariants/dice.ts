@@ -141,3 +141,10 @@ export function deliver(books: Books, id: string, randomHex: string): Books {
   }
   return next;
 }
+
+/** Bank reserve required before place: payout minus stake. */
+export function bankExtra(stake: bigint, side: Side, threshold: number): bigint {
+  const chance = winChance(side, threshold);
+  const payout = winPayout(stake, chance);
+  return payout - stake;
+}

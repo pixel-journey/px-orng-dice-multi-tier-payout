@@ -153,3 +153,8 @@ export function bankExtra(stake: bigint, side: Side, threshold: number): bigint 
 export function openBetCount(books: Books): number {
   return books.bets.filter((b) => b.status === "open").length;
 }
+
+/** How many bets have already resolved. */
+export function resolvedBetCount(books: Books): number {
+  return books.bets.filter((b) => b.status === "resolved").length;
+}

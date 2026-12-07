@@ -174,3 +174,8 @@ export function isAllResolved(books: Books): boolean {
 export function hasOpenBets(books: Books): boolean {
   return openBetCount(books) > 0;
 }
+
+/** True when the bank still has locked payout extras for open bets. */
+export function isReservedPositive(books: Books): boolean {
+  return BigInt(books.reserved) > 0n;
+}

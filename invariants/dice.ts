@@ -179,3 +179,8 @@ export function hasOpenBets(books: Books): boolean {
 export function isReservedPositive(books: Books): boolean {
   return BigInt(books.reserved) > 0n;
 }
+
+/** True when at least one bet has already resolved. No broadcast. */
+export function hasAnyResolved(books: Books): boolean {
+  return resolvedBetCount(books) > 0;
+}

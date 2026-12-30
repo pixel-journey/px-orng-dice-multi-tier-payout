@@ -14,7 +14,7 @@ describe("isReservedPositive", () => {
     assert.equal(isReservedPositive(books), false);
     books = place(books, {
       id: "1",
-      player: " intens",
+      player: "alice",
       stake: "100",
       side: "under",
       threshold: 50,

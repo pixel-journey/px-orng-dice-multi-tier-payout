@@ -5,6 +5,8 @@
 > **Catalog:** `px-contract-examples-vault` (private index; not this public course)  
 > **Path:** `px-contract-examples-vault` (private index; not this public course)
 
+A stake of `1` on the widest over pays `1`. The same stake on the narrowest under pays `98`. Chance `99`, which the table never returns, pays `0`. [STAKE-OF-ONE.md](STAKE-OF-ONE.md).
+
 **Goal:** Under/over threshold (2..98), rejection-sampled roll 1..100, 200 bps house edge, bank **reserves the extra before the bet is accepted**.
 
 **Code under test:** `npm test`. Entropy is a teaching input after oracle resolve — no live `orng.wax`.
